@@ -88,10 +88,10 @@
         number_layer {
             label = "NUM";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
+&kp TILDE  &kp PLUS          &kp MINUS          &kp STAR              &kp SLASH              &kp EQUAL                                 &kp AMPERSAND  &kp PG_UP      &kp N7        &kp N8        &kp N9        &kp PIPE
+&kp GRAVE  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp DOLLAR  &trans     &kp DOUBLE_QUOTES  &kp COLON      &kp PAGE_DOWN  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp BACKSLASH
+&trans     &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp EXCLAMATION       &kp AT                 &kp HASH    &kp CARET  &kp SINGLE_QUOTE   &kp MINUS      &kp N0         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp SEMICOLON
+&trans     &trans            &trans             &trans                &trans                 &trans      &trans     &trans             &trans                                                    &trans        &trans
             >;
         };
 
