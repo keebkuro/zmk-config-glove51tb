@@ -12,7 +12,7 @@ layers:
   - I
   - O
   - P
-  - BSPC
+  - DELETE
   - TAB
   - A
   - S
@@ -20,37 +20,37 @@ layers:
   - F
   - G
   - {t: ▽, type: trans}
-  - A
+  - {t: ▽, type: trans}
   - H
   - J
   - K
   - L
   - ;
   - RETURN
-  - LEFT SHIFT
+  - F21
   - Z
   - X
   - C
   - V
   - B
-  - SCROLL
-  - ''''
-  - N
-  - M
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '-'
+  - D
   - ','
   - .
   - /
-  - RIGHT SHIFT
+  - {t: ▽, type: trans}
   - LEFT CONTROL
-  - SYM
-  - LEFT CONTROL
+  - APP
+  - LEFT WIN
   - LEFT ALT
-  - LEFT GUI
-  - '&mkp LCLK'
-  - SPACE
-  - SPACE
-  - FUN
-  - \
+  - LCTRL
+  - NUM
+  - {t: SPACE, h: LEFT SHIFT}
+  - {t: RET, h: RIGHT SHIFT}
+  - SYM
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   NUM:
   - {t: ▽, type: trans}
@@ -98,7 +98,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -146,14 +146,14 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   FUN:
@@ -205,7 +205,7 @@ layers:
   - '&mkp RCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   MOUSE:
@@ -293,11 +293,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
