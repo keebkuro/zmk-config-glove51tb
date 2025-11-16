@@ -6,27 +6,27 @@ layers:
   - W
   - E
   - R
-  - T
-  - Y
+  - F
+  - J
   - U
-  - I
   - O
+  - L
   - P
   - DELETE
   - TAB
-  - A
-  - S
-  - D
-  - F
-  - G
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - H
-  - J
   - K
-  - L
+  - S
+  - T
+  - H
+  - M
+  - {t: ▽, type: trans}
   - ;
-  - RETURN
+  - G
+  - I
+  - E
+  - A
+  - Y
+  - BSPC
   - F21
   - Z
   - X
@@ -34,7 +34,7 @@ layers:
   - V
   - B
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''''
   - '-'
   - D
   - ','
