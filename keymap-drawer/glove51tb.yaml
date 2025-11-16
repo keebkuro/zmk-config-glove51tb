@@ -168,7 +168,7 @@ layers:
   - UP
   - PAGE DOWN
   - HOME
-  - {t: ▽, type: trans}
+  - Alt+F4
   - F1
   - F2
   - F3
@@ -182,7 +182,7 @@ layers:
   - DOWN
   - RIGHT
   - END
-  - {t: ▽, type: trans}
+  - Ctl+W
   - {t: ▽, type: trans}
   - BRIGHTNESS DEC
   - BRIGHTNESS INC
@@ -220,7 +220,7 @@ layers:
   - '&mkp MCLK'
   - Ctl+PAGE DOWN
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Alt+F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -234,7 +234,7 @@ layers:
   - SCROLL
   - '&mkp RCLK'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+W
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
