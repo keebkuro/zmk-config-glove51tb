@@ -13,7 +13,7 @@ layers:
   - L
   - P
   - DELETE
-  - TAB
+  - F21
   - K
   - S
   - T
@@ -27,7 +27,7 @@ layers:
   - A
   - Y
   - BSPC
-  - F21
+  - TAB
   - Z
   - X
   - C
@@ -113,7 +113,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Hyper+UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
@@ -126,9 +126,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: BT, h: '4'}
-  - {t: ▽, type: trans}
+  - Hyper+LEFT
+  - Hyper+DOWN
+  - Hyper+RIGHT
   - {t: ▽, type: trans}
   - BT CLR
   - {t: ▽, type: trans}
@@ -144,7 +144,7 @@ layers:
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
-  - {t: ▽, type: trans}
+  - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -191,9 +191,9 @@ layers:
   - VOLUME UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - INT5
-  - INT2
+  - PRINTSCREEN
+  - Ctl+Sft+HOME
+  - Ctl+Sft+END
   - Gui+Sft+LEFT
   - Gui+Sft+RIGHT
   - {t: ▽, type: trans}
