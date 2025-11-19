@@ -40,7 +40,7 @@ layers:
   - ','
   - .
   - /
-  - {t: ▽, type: trans}
+  - ':'
   - LEFT CONTROL
   - APP
   - LEFT WIN
@@ -51,7 +51,7 @@ layers:
   - {t: RET, h: RIGHT SHIFT}
   - FUN
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ;
   NUM:
   - '~'
   - +
@@ -92,7 +92,7 @@ layers:
   - '1'
   - '2'
   - '3'
-  - ;
+  - ':'
   - {t: ▽, type: trans}
   - ','
   - .
@@ -103,7 +103,7 @@ layers:
   - {t: ▽, type: trans}
   - SYM
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ;
   SYM:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
