@@ -4,43 +4,43 @@ layers:
   - ESC
   - Q
   - W
-  - R
-  - N
   - F
-  - J
-  - U
-  - O
-  - L
   - P
-  - DELETE
+  - G
+  - J
+  - L
+  - U
+  - Y
+  - ;
+  - BSPC
   - F21
-  - K
+  - A
+  - R
   - S
   - T
-  - H
-  - M
+  - D
   - {t: ▽, type: trans}
-  - ;
-  - G
-  - I
+  - '@'
+  - H
+  - N
   - E
-  - A
-  - Y
-  - BSPC
+  - I
+  - O
+  - '-'
   - TAB
   - Z
   - X
   - C
   - V
   - B
-  - {t: ▽, type: trans}
-  - ''''
-  - '-'
-  - D
+  - '#'
+  - '!'
+  - K
+  - M
   - ','
   - .
   - /
-  - ':'
+  - ''''
   - LEFT CONTROL
   - APP
   - LEFT WIN
@@ -50,8 +50,8 @@ layers:
   - {t: SPACE, h: LEFT SHIFT}
   - {t: RET, h: RIGHT SHIFT}
   - FUN
+  - \
   - {t: ▽, type: trans}
-  - ;
   NUM:
   - '~'
   - +
@@ -64,13 +64,13 @@ layers:
   - '7'
   - '8'
   - '9'
-  - '|'
+  - DEL
   - '`'
   - '['
   - ']'
   - (
   - )
-  - $
+  - ^
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&'
@@ -78,21 +78,21 @@ layers:
   - '4'
   - '5'
   - '6'
-  - \
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '{'
   - '}'
   - '!'
   - '@'
-  - '#'
-  - ^
+  - $
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '-'
   - '0'
   - '1'
   - '2'
   - '3'
-  - ':'
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ','
   - .
@@ -103,7 +103,7 @@ layers:
   - {t: ▽, type: trans}
   - SYM
   - {t: ▽, type: trans}
-  - ;
+  - {t: ▽, type: trans}
   SYM:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -192,8 +192,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PRINTSCREEN
-  - Ctl+Sft+HOME
-  - Ctl+Sft+END
+  - Alt+`
+  - Alt+`
   - Gui+Sft+LEFT
   - Gui+Sft+RIGHT
   - {t: ▽, type: trans}
