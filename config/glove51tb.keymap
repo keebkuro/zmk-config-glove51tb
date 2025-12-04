@@ -79,7 +79,7 @@
 &kp ESC           &kp Q      &kp W         &kp F         &kp P      &kp G                                             &kp J  &kp L  &kp U      &kp Y    &kp SEMI  &kp BSPC
 &kp F21           &kp A      &kp R         &kp S         &kp T      &kp D  &trans                &kp AT_SIGN          &kp H  &kp N  &kp E      &kp I    &kp O     &kp MINUS
 &kp TAB           &kp Z      &kp X         &kp C         &kp V      &kp B  &kp HASH              &kp EXCLAMATION      &kp K  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp SQT
-&kp LEFT_CONTROL  &kp K_APP  &kp LEFT_WIN  &kp LEFT_ALT  &kp LCTRL  &mo 1  &mt LEFT_SHIFT SPACE  &mt RIGHT_SHIFT RET  &mo 3                             &kp BSLH  &trans
+&kp LEFT_CONTROL  &kp K_APP  &kp LEFT_WIN  &kp LEFT_ALT  &kp LCTRL  &mo 1  &mt LEFT_SHIFT SPACE  &mt RIGHT_SHIFT RET  &mo 3                             &kp BSLH  &to 6
             >;
 
             sensor-bindings = <&mouse_wheel_scroll SCRL_UP SCRL_DOWN>;
@@ -134,6 +134,15 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
+            >;
+        };
+
+        QWERTY_LAYER {
+            bindings = <
+&kp ESC    &kp Q      &kp W         &kp E         &kp R      &kp T                                              &kp Y  &kp U  &kp I      &kp O    &kp P          &kp BSPC
+&kp F21    &kp A      &kp S         &kp D         &kp F      &kp G  &trans                &kp AT_SIGN           &kp H  &kp J  &kp K      &kp L    &kp SEMI       &kp MINUS
+&kp TAB    &kp Z      &kp X         &kp C         &kp V      &kp B  &kp HASH              &kp EXCLAMATION       &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH       &kp SQT
+&kp LCTRL  &kp K_APP  &kp LEFT_WIN  &kp LEFT_ALT  &kp LCTRL  &mo 1  &mt LEFT_SHIFT SPACE  &mt LEFT_SHIFT ENTER  &mo 3                             &kp BACKSLASH  &to 0
             >;
         };
     };
