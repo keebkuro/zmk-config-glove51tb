@@ -51,7 +51,7 @@ layers:
   - {t: RET, h: RIGHT SHIFT}
   - FUN
   - \
-  - {t: ▽, type: trans}
+  - {t: QWERTY_LAYER, h: toggle}
   NUM:
   - '~'
   - +
@@ -312,6 +312,58 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  QWERTY_LAYER:
+  - ESC
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - BSPC
+  - F21
+  - A
+  - S
+  - D
+  - F
+  - G
+  - {t: ▽, type: trans}
+  - '@'
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - '-'
+  - TAB
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - '#'
+  - '!'
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - ''''
+  - LCTRL
+  - APP
+  - LEFT WIN
+  - LEFT ALT
+  - LCTRL
+  - NUM
+  - {t: SPACE, h: LEFT SHIFT}
+  - {t: ENTER, h: LEFT SHIFT}
+  - FUN
+  - \
+  - {t: DEFAULT, h: toggle}
 combos:
 - p: [35, 36]
   k: SCROLL
