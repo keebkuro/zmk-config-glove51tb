@@ -13,7 +13,7 @@ layers:
   - Y
   - ;
   - BSPC
-  - F21
+  - {t: '[', h: F21}
   - A
   - R
   - S
