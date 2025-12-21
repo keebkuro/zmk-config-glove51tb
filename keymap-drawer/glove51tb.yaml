@@ -54,11 +54,11 @@ layers:
   - {t: QWERTY_LAYER, h: toggle}
   NUM:
   - '~'
-  - +
-  - '-'
-  - '*'
-  - /
-  - '='
+  - '{'
+  - '}'
+  - ','
+  - .
+  - ^
   - {t: ▽, type: trans}
   - PG UP
   - '7'
@@ -70,7 +70,7 @@ layers:
   - ']'
   - (
   - )
-  - ^
+  - $
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '%'
@@ -80,11 +80,11 @@ layers:
   - '6'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '{'
-  - '}'
-  - ','
-  - .
-  - $
+  - +
+  - '-'
+  - '*'
+  - /
+  - '='
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&'
