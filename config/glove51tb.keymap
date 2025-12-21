@@ -120,10 +120,10 @@
         mouse_layer {
             label = "MOUSE";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &kp LA(UP)     &kp LA(LEFT)      &mkp MCLK          &kp LA(RIGHT)  &trans         &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(PG_UP)  &mkp LCLK         &to 0              &mkp RCLK      &kp LC(PG_DN)  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &kp LG(UP)     &kp LG(DOWN)   &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo 3                                                              &trans         &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &kp LA(UP)     &kp LA(LEFT)      &mkp MCLK          &kp LA(RIGHT)  &trans               &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(PG_UP)  &mkp LCLK         &to 0              &mkp RCLK      &lt 7 LC(PAGE_DOWN)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &kp LG(UP)     &kp LG(DOWN)         &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo 3                                                              &trans               &trans
             >;
         };
 
@@ -143,6 +143,15 @@
 &mt F21 LEFT_BRACKET  &kp A      &kp S         &kp D         &kp F      &kp G  &trans                &kp AT_SIGN           &kp H  &kp J  &kp K      &kp L    &kp SEMI       &kp MINUS
 &kp TAB               &kp Z      &kp X         &kp C         &kp V      &kp B  &kp HASH              &kp EXCLAMATION       &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH       &kp SQT
 &kp LCTRL             &kp K_APP  &kp LEFT_WIN  &kp LEFT_ALT  &kp LCTRL  &mo 1  &mt LEFT_SHIFT SPACE  &mt LEFT_SHIFT ENTER  &mo 3                             &kp BACKSLASH  &to 0
+            >;
+        };
+
+        mouse_layer_slow {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
             >;
         };
     };
