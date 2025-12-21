@@ -192,8 +192,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PRINTSCREEN
-  - Alt+`
-  - Alt+`
+  - F23
+  - F24
   - Gui+Sft+LEFT
   - Gui+Sft+RIGHT
   - {t: ▽, type: trans}
