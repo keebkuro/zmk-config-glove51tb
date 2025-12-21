@@ -113,7 +113,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Hyper+UP
+  - Sft+UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
@@ -126,9 +126,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Hyper+LEFT
-  - Hyper+DOWN
-  - Hyper+RIGHT
+  - Ctl+F22
+  - Alt+F22
+  - Gui+F22
   - {t: ▽, type: trans}
   - BT CLR
   - {t: ▽, type: trans}
