@@ -108,7 +108,7 @@
         function_layer {
             label = "FUN";
             bindings = <
-&kp F7  &kp F8                &kp F9                &kp F10     &kp F11            &kp F12                          &kp LC(TAB)      &kp PG_UP  &kp UP    &kp PAGE_DOWN     &kp LS(TAB)        &kp LA(F4)
+&kp F7  &kp F8                &kp F9                &kp F10     &kp F11            &kp F12                          &kp LC(TAB)      &kp PG_UP  &kp UP    &kp PAGE_DOWN     &kp LA(TAB)        &kp LA(F4)
 &kp F1  &kp F2                &kp F3                &kp F4      &kp F5             &kp F6           &trans  &trans  &kp HOME         &kp LEFT   &kp DOWN  &kp RIGHT         &kp END            &kp LC(W)
 &trans  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp C_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &trans  &kp PRINTSCREEN  &kp F23    &kp F24   &kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &trans
 &trans  &trans                &trans                &trans      &trans             &mo 2            &trans  &trans  &trans                                                  &trans             &trans
