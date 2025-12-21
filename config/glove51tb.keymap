@@ -98,10 +98,10 @@
         symbol_layer {
             label = "SYM";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                      &trans  &trans                    &kp LS(LA(LC(LG(UP))))    &trans                     &trans        &bt BT_CLR_ALL
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans  &kp LG(LC(LA(LS(LEFT))))  &kp LS(LC(LA(LG(DOWN))))  &kp LS(LA(LC(LG(RIGHT))))  &trans        &bt BT_CLR
-&trans  &trans  &trans  &trans  &trans  &ind_con  &ind_bat  &trans  &trans  &bt BT_SEL 0              &bt BT_SEL 1              &bt BT_SEL 2               &bt BT_SEL 3  &bt BT_SEL 4
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans                                                                                 &trans        &trans
+&trans  &trans  &trans  &trans  &trans  &trans                      &trans  &trans        &kp LS(UP)    &trans        &trans        &bt BT_CLR_ALL
+&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans  &kp LC(F22)   &kp LA(F22)   &kp LG(F22)   &trans        &bt BT_CLR
+&trans  &trans  &trans  &trans  &trans  &ind_con  &ind_bat  &trans  &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans                                            &trans        &trans
             >;
         };
 
