@@ -26,7 +26,6 @@
         device = <&trackball>;
         input-processors = <
             &zip_temp_layer 4 30000          // オートマウスレイヤー（AML）: トラックボール動作時に自動的にレイヤー4を有効化（30s）
-            &zip_temp_layer_scaler 7 1 2     // レイヤー7が有効な間、移動量を1/2（1/2倍）にする
         >;
 
         scroller {
