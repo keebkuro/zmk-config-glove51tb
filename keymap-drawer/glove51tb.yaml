@@ -41,7 +41,7 @@ layers:
   - .
   - /
   - ''''
-  - LEFT CONTROL
+  - F19
   - APP
   - LEFT WIN
   - LEFT ALT
@@ -113,7 +113,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Sft+UP
+  - Sft+F22
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
