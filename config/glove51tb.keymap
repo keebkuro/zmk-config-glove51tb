@@ -98,20 +98,20 @@
         symbol_layer {
             label = "SYM";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                      &trans  &trans        &kp LS(F22)   &trans        &trans        &bt BT_CLR_ALL
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans  &kp LC(F22)   &kp LA(F22)   &kp LG(F22)   &trans        &bt BT_CLR
-&trans  &trans  &trans  &trans  &trans  &ind_con  &ind_bat  &trans  &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans                                            &trans        &trans
+&trans  &trans  &trans  &trans  &trans  &trans                      &trans           &trans        &trans        &trans        &trans             &bt BT_CLR_ALL
+&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &kp LC(PAGE_UP)  &kp F23       &kp F24       &trans        &kp LC(PAGE_DOWN)  &bt BT_CLR
+&trans  &trans  &trans  &trans  &trans  &ind_con  &ind_bat  &trans  &trans           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3       &bt BT_SEL 4
+&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans                                                     &trans             &trans
             >;
         };
 
         function_layer {
             label = "FUN";
             bindings = <
-&kp F7  &kp F8                &kp F9                &kp F10     &kp F11            &kp F12                          &kp LC(TAB)      &kp PG_UP  &kp UP    &kp PAGE_DOWN     &kp LA(TAB)        &kp LA(F4)
-&kp F1  &kp F2                &kp F3                &kp F4      &kp F5             &kp F6           &trans  &trans  &kp HOME         &kp LEFT   &kp DOWN  &kp RIGHT         &kp END            &kp LC(W)
-&trans  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp C_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &trans  &kp PRINTSCREEN  &kp F23    &kp F24   &kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &trans
-&trans  &trans                &trans                &trans      &trans             &mo 2            &trans  &trans  &trans                                                  &trans             &trans
+&kp F7  &kp F8                &kp F9                &kp F10     &kp F11            &kp F12                                            &kp LC(TAB)      &kp PG_UP     &kp UP             &kp PAGE_DOWN  &kp LA(TAB)        &kp LA(F4)
+&kp F1  &kp F2                &kp F3                &kp F4      &kp F5             &kp F6           &trans  &kp LG(LC(LA(N0)))        &kp HOME         &kp LEFT      &kp DOWN           &kp RIGHT      &kp END            &kp LC(W)
+&trans  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp C_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &kp LG(LC(LA(NUMBER_1)))  &kp PRINTSCREEN  &kp LG(LEFT)  &kp LG(PAGE_DOWN)  &kp LG(RIGHT)  &kp LG(LS(RIGHT))  &trans
+&trans  &trans                &trans                &trans      &trans             &mo 2            &trans  &trans                    &trans                                                           &trans             &trans
             >;
 
             sensor-bindings = <&sensor_rotate_kp C_VOLUME_DOWN C_VOLUME_UP>;
@@ -120,10 +120,10 @@
         mouse_layer {
             label = "MOUSE";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &kp LA(UP)     &kp LA(LEFT)      &mkp MCLK          &kp LA(RIGHT)  &kp LC(T)          &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(PG_UP)  &mkp LCLK         &to 0              &mkp RCLK      &kp LC(PAGE_DOWN)  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &kp LG(UP)     &kp LG(DOWN)       &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo 3                                                              &trans             &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &kp LA(UP)     &kp LA(LEFT)  &mkp MCLK  &kp LA(RIGHT)  &kp LC(T)          &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(PG_UP)  &mkp LCLK     &to 0      &mkp RCLK      &kp LC(PAGE_DOWN)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans        &trans     &trans         &trans             &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo 3                                                  &trans             &trans
             >;
         };
 
