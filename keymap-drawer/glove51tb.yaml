@@ -113,7 +113,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Sft+F22
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
@@ -125,11 +125,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - Ctl+PAGE UP
+  - F23
+  - F24
   - {t: ▽, type: trans}
-  - Ctl+F22
-  - Alt+F22
-  - Gui+F22
-  - {t: ▽, type: trans}
+  - Ctl+PAGE DOWN
   - BT CLR
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -176,7 +176,7 @@ layers:
   - F5
   - F6
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+Ctl+Alt+0
   - HOME
   - LEFT
   - DOWN
@@ -190,11 +190,11 @@ layers:
   - VOLUME DOWN
   - VOLUME UP
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+Ctl+Alt+1
   - PRINTSCREEN
-  - F23
-  - F24
-  - Gui+Sft+LEFT
+  - Gui+LEFT
+  - Gui+PAGE DOWN
+  - Gui+RIGHT
   - Gui+Sft+RIGHT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -244,10 +244,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+Sft+LEFT
-  - Gui+Sft+RIGHT
-  - Gui+UP
-  - Gui+DOWN
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
