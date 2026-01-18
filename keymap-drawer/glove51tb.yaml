@@ -46,7 +46,7 @@ layers:
   - LEFT WIN
   - LEFT ALT
   - {t: Alt+SPACE, h: LCTRL}
-  - {t: F23, h: SYM}
+  - {t: F23, h: NUM}
   - {t: SPACE, h: LEFT SHIFT}
   - {t: RET, h: RIGHT SHIFT}
   - {t: F24, h: FUN}
@@ -98,7 +98,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - SYM
@@ -153,7 +153,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   FUN:
