@@ -79,7 +79,7 @@
 &kp ESC               &kp Q      &kp W         &kp F         &kp P                &kp G                                                 &kp J      &kp L  &kp U      &kp Y    &kp SEMI  &kp BSPC
 &mt F21 LEFT_BRACKET  &kp A      &kp R         &kp S         &kp T                &kp D      &trans                &kp AT_SIGN          &kp H      &kp N  &kp E      &kp I    &kp O     &kp MINUS
 &kp TAB               &kp Z      &kp X         &kp C         &kp V                &kp B      &kp HASH              &kp EXCLAMATION      &kp K      &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp SQT
-&kp F19               &kp K_APP  &kp LEFT_WIN  &kp LEFT_ALT  &mt LCTRL LA(SPACE)  &lt 2 F23  &mt LEFT_SHIFT SPACE  &mt RIGHT_SHIFT RET  &lt 3 F24                             &kp BSLH  &to 6
+&kp F19               &kp K_APP  &kp LEFT_WIN  &kp LEFT_ALT  &mt LCTRL LA(SPACE)  &lt 1 F23  &mt LEFT_SHIFT SPACE  &mt RIGHT_SHIFT RET  &lt 3 F24                             &kp BSLH  &to 6
             >;
 
             sensor-bindings = <&mouse_wheel_scroll SCRL_UP SCRL_DOWN>;
