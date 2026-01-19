@@ -32,6 +32,16 @@
     acceleration-exponent = <0>;
 };
 
+&lt {
+    tapping-term-ms = <70>;
+    flavor = "balanced";
+};
+
+&mt {
+    tapping-term-ms = <70>;
+    flavor = "balanced";
+};
+
 / {
     input_processors {
         zip_wheel_scaler: zip_wheel_scaler {
