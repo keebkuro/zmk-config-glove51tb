@@ -192,9 +192,9 @@ layers:
   - {t: ▽, type: trans}
   - Gui+Ctl+Alt+1
   - PRINTSCREEN
-  - Gui+LEFT
-  - Gui+PAGE DOWN
-  - Gui+RIGHT
+  - F16
+  - F18
+  - F17
   - Gui+Sft+RIGHT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
