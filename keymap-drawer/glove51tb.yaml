@@ -45,7 +45,7 @@ layers:
   - APP
   - LEFT WIN
   - LEFT ALT
-  - {t: Alt+SPACE, h: LCTRL}
+  - {t: Alt+Sft+SPACE, h: LCTRL}
   - {t: F23, h: NUM}
   - {t: SPACE, h: LEFT SHIFT}
   - {t: RET, h: RIGHT SHIFT}
