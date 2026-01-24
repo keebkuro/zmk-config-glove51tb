@@ -120,10 +120,10 @@
         function_layer {
             label = "FUN";
             bindings = <
-&kp F7  &kp F8                &kp F9                &kp F10     &kp F11            &kp F12                                            &kp LC(TAB)      &kp PG_UP  &kp UP    &kp PAGE_DOWN  &kp LA(TAB)        &kp LA(F4)
-&kp F1  &kp F2                &kp F3                &kp F4      &kp F5             &kp F6           &trans  &kp LG(LC(LA(N0)))        &kp HOME         &kp LEFT   &kp DOWN  &kp RIGHT      &kp END            &kp LC(W)
-&trans  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp C_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &kp LG(LC(LA(NUMBER_1)))  &kp PRINTSCREEN  &kp F16    &kp F18   &kp F17        &kp LG(LS(RIGHT))  &trans
-&trans  &trans                &trans                &trans      &trans             &mo 2            &trans  &trans                    &trans                                               &trans             &trans
+&kp F7  &kp F8                &kp F9                &kp F10     &kp F11            &kp F12                                            &kp LC(TAB)      &kp PG_UP  &kp UP       &kp PAGE_DOWN  &kp LA(TAB)  &kp LA(F4)
+&kp F1  &kp F2                &kp F3                &kp F4      &kp F5             &kp F6           &trans  &kp LG(LC(LA(N0)))        &kp HOME         &kp LEFT   &kp DOWN     &kp RIGHT      &kp END      &kp LC(W)
+&trans  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp C_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &kp LG(LC(LA(NUMBER_1)))  &kp PRINTSCREEN  &kp F18    &kp LC(F18)  &kp LS(F18)    &kp LA(F18)  &trans
+&trans  &trans                &trans                &trans      &trans             &mo 2            &trans  &trans                    &trans                                                  &trans       &trans
             >;
 
             sensor-bindings = <&sensor_rotate_kp C_VOLUME_DOWN C_VOLUME_UP>;
